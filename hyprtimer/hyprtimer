@@ -1,0 +1,10 @@
+#!/bin/bash
+
+
+
+
+
+# TODO add seconds processing 
+# TODO play notification on repeat 
+
+sleep $1m && notify-send "⏰ Timer" "$1 minutes finished" && paplay /usr/share/success.mp3
